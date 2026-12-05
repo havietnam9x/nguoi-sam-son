@@ -1,0 +1,79 @@
+---
+name: nguoi-sam-son
+description: Viết và soạn sẵn bài cho series "Chuyện con người, lịch sử Sầm Sơn" trên fanpage Sầm Sơn Beach (facebook.com/samsonbeach), theo mẫu anh Nam duyệt ngày 6/12/2026. Tìm chuyện từ nhiều nguồn kiểm chứng được (cổng phường samson.thanhhoa.gov.vn, báo chí, Wikimedia Commons), viết caption ngắn kể chuyện qua ảnh, có hook in đậm và 3-4 phương án hook, hashtag #SamSonBeach, rồi tạo thư mục "NN | Nhánh | Tên bài" trong "Bài chưa Đăng" trên Google Drive gồm 1 Google Doc và ảnh. Dùng khi anh Nam nói "nguoi-sam-son", "Người Sầm Sơn", "Sầm Sơn xưa", "series Sầm Sơn", "viết bài fanpage Sầm Sơn Beach", "làm bài tuần sau cho Sầm Sơn", "kể chuyện người Sầm Sơn", "bài lịch sử Sầm Sơn", hoặc đưa link một bài về người hay di tích Sầm Sơn muốn biến thành bài đăng, kể cả khi không gọi tên skill.
+---
+
+# Người Sầm Sơn: series chuyện con người và lịch sử
+
+Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyến từng chạy tốt nhất của Trang sau lễ hội: bài người "canh sóng" 1.190 tương tác, "100 năm lột xác" 1.033. Tinh thần: **tôn vinh người Sầm Sơn, niềm tự hào quê biển, lan tỏa điều tích cực**. Người đọc là người Sầm Sơn, người Thanh Hóa xa quê và du khách từng đến. Họ lướt nhanh, dừng lại vì một bức ảnh, ở lại vì một câu.
+
+## Hai nhánh, hai bài mỗi tuần
+
+| Nhánh | Thường đăng | Nội dung | Hashtag |
+| --- | --- | --- | --- |
+| Sầm Sơn xưa | Thứ Ba 19h30 | Truyền thuyết, di tích, mốc lịch sử, ảnh xưa và nay | #SamSonBeach #SầmSơnXưa |
+| Người Sầm Sơn | Thứ Sáu 19h30 | Người thật đáng tôn vinh: liệt sĩ, thầy cô, ngư dân, người cứu hộ, nghệ nhân | #SamSonBeach #NgườiSầmSơn |
+
+Đổi ngày giữa hai nhánh khi cần trúng ngày kỷ niệm (ví dụ 18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề đang dùng: xem `references/lich-va-chu-de.md`.
+
+## Quy trình một bài
+
+1. **Chọn chuyện.** Lấy từ lịch, hoặc quét nguồn mới (`references/nguon.md`). Ưu tiên chuyện có ảnh đẹp và một chi tiết làm người ta dừng lại.
+2. **Đọc tận nơi nguồn gốc.** Mở bài gốc, không dựa vào đoạn trích của kết quả tìm kiếm. Ghi lại từng dữ kiện sẽ dùng kèm nguồn và ngày đăng. Lấy nguồn đa dạng: cổng phường là nguồn chính nhưng mỗi bài nên đối chiếu thêm ít nhất một nguồn khác khi có (VnExpress, Báo Văn Hóa, Nhân Dân, Báo Thanh Hóa...).
+3. **Lấy ảnh** (cách làm ở `references/anh.md`). 2-3 ảnh, ảnh bìa là ảnh kể chuyện mạnh nhất. Đặt tên `01-mo-ta-ngan.jpg`, `02-...`.
+4. **Viết caption** theo khung bên dưới, kèm 3-4 phương án hook.
+5. **Đưa vào Drive**: tạo thư mục bài trong "Bài chưa Đăng", tải ảnh lên, tạo Google Doc theo `assets/mau-doc.html`.
+6. **Báo anh Nam** link thư mục, nói hook đề xuất và điểm nào cần anh quyết (ảnh, xin phép gia đình...).
+
+## Khung caption (mẫu đã duyệt)
+
+Caption ngắn, 60-120 chữ, ảnh là chính. Chia **khối**, không chia từng câu một đoạn:
+
+```
+**[Hook: một dòng, in đậm]**
+
+[Khối thân bài: 3-6 câu, mỗi câu xuống dòng liền nhau, KHÔNG có dòng trống giữa các câu.
+Chuyện dài có thể tách 2 khối, ví dụ khối 1 là câu chuyện, khối 2 là nơi chốn hay ý nghĩa.]
+
+[Câu hỏi mời người đọc kể chuyện của họ: khối riêng]
+
+Nguồn: tên nguồn (ngày đăng)
+Ảnh: tác giả (giấy phép) nếu ảnh không phải của nguồn trên
+
+#SamSonBeach #NgườiSầmSơn
+```
+
+Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng nguồn và dòng hashtag tách riêng để không lẫn vào chuyện.
+
+Giọng văn: kể như người địa phương kể cho nhau nghe, câu ngắn, chi tiết thật (ngày tháng, con số, tên đất). Kết bằng một câu tri ân hoặc tự hào nếu hợp, không lên lớp, không sáo rỗng. Không dùng dấu gạch dài (—), dùng dấu "-". Không emoji.
+
+## Hook
+
+Hook là dòng duy nhất người lướt chắc chắn đọc, phải đứng một mình trước chữ "Xem thêm" và hiểu trong 2 giây. Bài nào cũng có hook in đậm, và trong Doc liệt kê 3-4 phương án theo các công thức khác nhau, đánh dấu phương án đề xuất và nói vì sao. Công thức và ví dụ đã duyệt: `references/cong-thuc-hook.md`.
+
+## Không bịa, và cẩn trọng với người thật
+
+- Mọi dữ kiện trong caption phải có trong nguồn đã mở. Con số tự tính (ví dụ "57 năm" = 2026 - 1969) thì ghi rõ cách tính trong phần Dữ kiện của Doc.
+- Không thêm chi tiết cảm xúc mà nguồn không có ("mẹ anh khóc", "cả làng ra đón") dù nghe hay.
+- Truyền thuyết thì kể là truyền thuyết ("Ngày xưa...", "Chuyện kể rằng..."), không trình bày như sự kiện.
+- Nhân vật không sinh ra ở Sầm Sơn (ví dụ thầy cô quê nơi khác): "Người Sầm Sơn" hiểu là người gắn bó, cống hiến cho Sầm Sơn. Không viết là họ sinh ra ở đây; ghi lưu ý trong Doc.
+- Trẻ em: không dùng ảnh chụp riêng một em làm tâm điểm, không nêu tên học sinh.
+- Liệt sĩ, người cao tuổi, gia đình có tang: đề xuất hỏi ý gia đình trước; ghi vào checklist. Không chạy quảng cáo cho các bài này.
+- Gặp chuyện phỏng vấn trực tiếp: chỉ dùng điều nhân vật nói, đọc lại câu trích cho họ trước khi đăng.
+- Gọi đúng địa danh hiện tại: từ năm 2025 Sầm Sơn là phường Sầm Sơn và phường Nam Sầm Sơn (tỉnh Thanh Hóa), không còn là "thành phố". Bài lịch sử thì dùng tên đúng của thời đó (thị trấn 1963, thị xã 1981, thành phố 2017).
+
+## Google Drive
+
+- Thư mục gốc: "Series Người Sầm Sơn" (id `1_NyJw7qt_A96_Qgf36qz-ssqohjSkgk0`).
+  - "Bài chưa Đăng" (id `1chht1KQTLS-MLNAwNK5HJvVp4XjkHKVF`): bài chờ duyệt.
+  - "Bài đã đăng" (id `1YdEBQJtw4J1OHe7bkDpoJx8g8DKnv8Wx`): chuyển thư mục bài sang đây sau khi đăng, ghi link bài vào cuối Doc.
+- Tên thư mục bài: `NN | Nhánh | Tên bài`, ví dụ `02 | Người Sầm Sơn | Liệt sĩ Cao Đăng Chính về với đất mẹ sau 57 năm`. **NN đánh theo thứ tự ngày đăng** (không theo thứ tự viết), tiếp nối số lớn nhất đang có trong cả hai thư mục; kiểm tra bằng tìm kiếm trước khi đặt số.
+- Trong thư mục: 1 Google Doc cùng tên thư mục, và các ảnh.
+- Tạo Doc bằng cách tải HTML lên với `contentMimeType: text/html` (Drive tự đổi sang Google Doc). Connector Drive không sửa được nội dung Doc: muốn sửa thì tạo Doc mới rồi bỏ Doc cũ vào thùng rác, và đọc lại Doc anh Nam đã sửa trước khi ghi đè để không mất phần anh sửa.
+- Khi anh Nam nói "anh vừa sửa": tải Doc về dạng `text/markdown` để thấy cả cách chia dòng, so với bản mình viết, rút quy tắc và cập nhật skill này.
+
+## Liên quan
+
+- Phân tích fanpage và lý do chọn tuyến: https://claude.ai/artifact/WqYwEkw8vByp98SYir5j14
+- Kế hoạch series 8 tuần đầu: https://claude.ai/artifact/HXGa92s55wAAWyXRAHRb6J
+- Văn phong cá nhân của anh Nam (skill van-phong-ha-viet-nam) KHÔNG áp dụng ở đây: đây là giọng của Trang, kể chuyện quê, không phải giọng chuyên gia SEO.

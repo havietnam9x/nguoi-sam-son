@@ -1,0 +1,9 @@
+{
+  "name": "nguoi-sam-son",
+  "version": "1.0.0",
+  "description": "Series \"Chuyện con người, lịch sử Sầm Sơn\" cho fanpage Sầm Sơn Beach: tìm chuyện từ nguồn kiểm chứng được, viết caption ngắn kể chuyện qua ảnh có hook, soạn thư mục bài (Google Doc + ảnh) trên Google Drive để anh Nam duyệt.",
+  "author": {
+    "name": "Hà Việt Nam (The One)"
+  },
+  "keywords": ["fanpage", "sam-son", "storytelling", "facebook", "content"]
+}

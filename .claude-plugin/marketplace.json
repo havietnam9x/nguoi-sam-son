@@ -1,0 +1,14 @@
+{
+  "name": "nguoi-sam-son",
+  "owner": {
+    "name": "Hà Việt Nam (The One)"
+  },
+  "plugins": [
+    {
+      "name": "nguoi-sam-son",
+      "source": "./",
+      "description": "Series Người Sầm Sơn / Sầm Sơn xưa cho fanpage Sầm Sơn Beach.",
+      "version": "1.0.0"
+    }
+  ]
+}
