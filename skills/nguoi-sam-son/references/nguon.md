@@ -7,10 +7,11 @@ Lấy nguồn đa dạng (anh Nam dặn 6/12/2026). Cổng phường là nguồn
 | Nguồn | Dùng cho | Ghi chú |
 | --- | --- | --- |
 | samson.thanhhoa.gov.vn (Cổng TTĐT phường Sầm Sơn) | Chuyện người (mục Văn hóa - Xã hội), liệt sĩ được đón về, thầy cô, truyền thuyết (mục Du lịch Thanh Hóa), lịch sử (Giới thiệu > Lịch sử hình thành và phát triển) | Trang yêu cầu ghi nguồn "samson.thanhhoa.gov.vn" khi dùng lại. Máy chủ chặn công cụ tải từ đám mây: đọc qua Chrome. |
-| Tab Tin tức của Google, từ khóa "sầm sơn" | Chuyện mới trong tuần | Mở từng bài gốc |
+| namsamson.thanhhoa.gov.vn (Cổng TTĐT phường Nam Sầm Sơn) | Sự kiện, người tốt việc tốt ở Nam Sầm Sơn (hiến máu, nhà tình nghĩa, văn nghệ) | Trang cho phép dùng lại khi ghi nguồn "namsamson.thanhhoa.gov.vn"; ảnh trong bài dùng được kèm dòng nguồn. |
+| Tab Tin tức của Google | Nguồn chính để bắt tin thời sự | URL: news.google.com/search?q=%22S%E1%BA%A7m%20S%C6%A1n%22%20when%3A30d&hl=vi&gl=VN&ceid=VN%3Avi (đổi 30d thành 14d). Đọc bằng get_page_text, mở từng bài gốc. |
 | VnExpress | Lịch sử, ảnh xưa, mốc hành chính | Bài "Sầm Sơn 100 năm trước" (19/5/2024) |
 | Báo Văn Hóa (baovanhoa.vn) | Di tích, lễ hội, tập kết 1954 | |
-| Nhân Dân, Báo Thanh Hóa, Người Quan Sát | Đối chiếu sự kiện, lễ hội | |
+| Nhân Dân, Báo Thanh Hóa (vhds.baothanhhoa.vn mục Điểm đến), Người Quan Sát | Đối chiếu sự kiện, lễ hội, chuyện theo mùa | Ảnh báo có bản quyền, nhiều ảnh cắt từ video có logo đài: lấy dữ kiện, còn ảnh thì tìm Commons, cổng phường hoặc đội fanpage tự chụp. |
 | Wikimedia Commons | Ảnh di tích, bưu ảnh thời Pháp | Đọc giấy phép của từng ảnh, ghi tác giả |
 
 ## Dữ kiện đã kiểm (dùng lại được)

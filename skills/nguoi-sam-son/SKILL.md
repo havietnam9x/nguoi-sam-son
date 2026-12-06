@@ -16,11 +16,13 @@ Từ 6/12/2026 series đăng **3 bài mỗi ngày**: sáng 9h00, chiều 15h00, 
 | Sầm Sơn xưa | Truyền thuyết, di tích, mốc lịch sử, ảnh xưa và nay | #SamSonBeach #SầmSơnXưa |
 | Người Sầm Sơn | Người thật đáng tôn vinh: liệt sĩ, thầy cô, ngư dân, người cứu hộ, nghệ nhân | #SamSonBeach #NgườiSầmSơn |
 
+**Ưu tiên chuyện mới, có tính thời sự** (anh Nam dặn 6/12/2026): mỗi ngày ít nhất 2/3 bài lấy từ tin trong 2-3 tuần gần nhất (sự kiện của phường, người thật vừa được nhắc tới, chuyện đúng mùa, đúng dịp). Chuyện lịch sử thuần chỉ dùng khi trúng ngày kỷ niệm hoặc nối được với một tin mới; các bài lịch sử đã viết sẵn nằm ở thư mục "Bài dự trữ" trên Drive.
+
 Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không để hai bài cùng một kiểu chuyện liền nhau. Bài nhẹ, dễ chia sẻ để sáng; bài cảm xúc mạnh để tối. Ưu tiên trúng ngày kỷ niệm (18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề: `references/lich-va-chu-de.md`.
 
 ## Quy trình một bài
 
-1. **Chọn chuyện.** Lấy từ lịch, hoặc quét nguồn mới (`references/nguon.md`). Ưu tiên chuyện có ảnh đẹp và một chi tiết làm người ta dừng lại.
+1. **Chọn chuyện.** Quét tin mới trước (`references/nguon.md`: Tab Tin tức của Google 14-30 ngày, cổng phường Sầm Sơn và Nam Sầm Sơn), rồi mới đến lịch và kho chủ đề. Ưu tiên chuyện mới, có ảnh dùng được và một chi tiết làm người ta dừng lại.
 2. **Đọc tận nơi nguồn gốc.** Mở bài gốc, không dựa vào đoạn trích của kết quả tìm kiếm. Ghi lại từng dữ kiện sẽ dùng kèm nguồn và ngày đăng. Lấy nguồn đa dạng: cổng phường là nguồn chính nhưng mỗi bài nên đối chiếu thêm ít nhất một nguồn khác khi có (VnExpress, Báo Văn Hóa, Nhân Dân, Báo Thanh Hóa...).
 3. **Lấy ảnh** (cách làm ở `references/anh.md`). 2-3 ảnh, ảnh bìa là ảnh kể chuyện mạnh nhất. Đặt tên `01-mo-ta-ngan.jpg`, `02-...`.
 4. **Viết caption** theo khung bên dưới, kèm 3-4 phương án hook.
@@ -38,6 +40,9 @@ Caption ngắn, 60-120 chữ, ảnh là chính. Chia **khối**, không chia t�
 [Khối thân bài: 3-6 câu, mỗi câu xuống dòng liền nhau, KHÔNG có dòng trống giữa các câu.
 Chuyện dài có thể tách 2 khối, ví dụ khối 1 là câu chuyện, khối 2 là nơi chốn hay ý nghĩa.]
 
+[Câu kết tự hào: khối riêng, BẮT BUỘC. 1-2 câu tôn vinh con người và Sầm Sơn,
+nối thẳng từ chuyện vừa kể.]
+
 [Câu hỏi mời người đọc kể chuyện của họ: khối riêng]
 
 Nguồn: tên nguồn (ngày đăng)
@@ -48,7 +53,7 @@ Nguồn: tên nguồn (ngày đăng)
 
 Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng nguồn và dòng hashtag tách riêng để không lẫn vào chuyện.
 
-Giọng văn: kể như người địa phương kể cho nhau nghe, câu ngắn, chi tiết thật (ngày tháng, con số, tên đất). Kết bằng một câu tri ân hoặc tự hào nếu hợp, không lên lớp, không sáo rỗng. Không dùng dấu gạch dài (—), dùng dấu "-". Không emoji.
+Giọng văn: kể như người địa phương kể cho nhau nghe, câu ngắn, chi tiết thật (ngày tháng, con số, tên đất). **Bài nào cũng kết bằng một khối tự hào về con người và Sầm Sơn** (anh Nam dặn 6/12/2026), đặt ngay trước câu hỏi. Câu kết phải mọc ra từ chính chuyện vừa kể (người thợ đá và họa sĩ của nhà thờ, ngư dân giữ nghề, bà con hiến máu), không dùng câu chung chung gắn vào bài nào cũng được, không lên lớp. Câu kết là lời của fanpage nên được bày tỏ cảm xúc, nhưng không được thêm dữ kiện mà nguồn không có. Không dùng dấu gạch dài (—), dùng dấu "-". Không emoji.
 
 ## Hook
 

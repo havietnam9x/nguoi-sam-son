@@ -7,11 +7,22 @@ Từ 6/12/2026: 3 bài/ngày (9h00, 15h00, 19h30). Số NN theo thứ tự đăn
 | 01 | CN 6/12 9h00 | Xưa | Thần Độc Cước, người giữ biển một chân | Đã lên lịch |
 | 02 | CN 6/12 15h00 | Người | Liệt sĩ Cao Đăng Chính về với đất mẹ sau 57 năm | Đã lên lịch |
 | 03 | CN 6/12 19h30 | Người | Thầy Lê Quốc Tĩnh, gần 35 năm dạy Hóa | Đã lên lịch |
-| 04 | T2 7/12 9h00 | Xưa | Bác Hồ kéo lưới cùng ngư dân, hè 1960 | Chờ duyệt |
-| 05 | T2 7/12 15h00 | Xưa | Hòn Trống Mái, "tảng đá treo" | Chờ duyệt |
-| 06 | T2 7/12 19h30 | Người | Người kéo lưới, hơn một thế kỷ bám biển | Chờ duyệt |
+| 04 | T2 7/12 9h00 | Người | Mùa đông, theo ngư dân Sầm Sơn kéo lưới (Báo Thanh Hóa 21/11) | Chờ duyệt |
+| 05 | T2 7/12 15h00 | Xưa | Nhà thờ Giáo xứ Sầm Sơn, trăm năm trên một nền đất (Báo Thanh Hóa 5/12) | Chờ duyệt |
+| 06 | T2 7/12 19h30 | Người | 315 đơn vị máu của người Nam Sầm Sơn (cổng phường Nam Sầm Sơn 3/12) | Chờ duyệt |
+
+## Bài dự trữ (đã viết xong, thư mục "Bài dự trữ" trên Drive)
+
+Ba bài lịch sử viết cho 7/12 bản đầu, thay bằng bài thời sự theo lời anh Nam. Khi dùng: đổi tên thư mục sang số NN mới, chuyển về "Bài chưa Đăng", thêm khối kết tự hào nếu chưa có.
+
+- Bác Hồ kéo lưới cùng ngư dân Sầm Sơn, hè 1960 (hợp 17/7, hoặc nối với tin về làng chài).
+- Hòn Trống Mái, "tảng đá treo" trên núi Trường Lệ (hợp 31/12, dịp di tích quốc gia đặc biệt).
+- Người kéo lưới, hơn một thế kỷ bám biển.
 
 ## Kho chủ đề còn lại
+
+Tin mới chưa dùng (6/12/2026): Nam Sầm Sơn giải A liên hoan nghệ thuật quần chúng tỉnh; khởi công nhà tình nghĩa cho bà Lê Thị Chung (TDP Quảng Minh); "Mùa sứa biển ở Sầm Sơn" (VTV, 23/11); thí sinh Sao Mai 2026 thăm Sầm Sơn; Festival Diều lần đầu ở Sầm Sơn (100 nghệ nhân, 15 CLB). Đọc bài gốc trước khi dùng.
+
 
 - 18/12: Sầm Sơn thành thị xã 18/12/1981, tròn 45 năm (đủ nguồn).
 - 22/12: Ngày Quân đội, cựu chiến binh / liệt sĩ Sầm Sơn (đọc bài cổng phường).
