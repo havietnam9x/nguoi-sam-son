@@ -7,14 +7,16 @@ description: Viết và soạn sẵn bài cho series "Chuyện con người, l�
 
 Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyến từng chạy tốt nhất của Trang sau lễ hội: bài người "canh sóng" 1.190 tương tác, "100 năm lột xác" 1.033. Tinh thần: **tôn vinh người Sầm Sơn, niềm tự hào quê biển, lan tỏa điều tích cực**. Người đọc là người Sầm Sơn, người Thanh Hóa xa quê và du khách từng đến. Họ lướt nhanh, dừng lại vì một bức ảnh, ở lại vì một câu.
 
-## Hai nhánh, hai bài mỗi tuần
+## Hai nhánh, ba bài mỗi ngày
 
-| Nhánh | Thường đăng | Nội dung | Hashtag |
-| --- | --- | --- | --- |
-| Sầm Sơn xưa | Thứ Ba 19h30 | Truyền thuyết, di tích, mốc lịch sử, ảnh xưa và nay | #SamSonBeach #SầmSơnXưa |
-| Người Sầm Sơn | Thứ Sáu 19h30 | Người thật đáng tôn vinh: liệt sĩ, thầy cô, ngư dân, người cứu hộ, nghệ nhân | #SamSonBeach #NgườiSầmSơn |
+Từ 6/12/2026 series đăng **3 bài mỗi ngày**: sáng 9h00, chiều 15h00, tối 19h30. Anh Nam duyệt 3 bài của ngày trong Drive, rồi lên lịch cả 3 trên Meta Business Suite.
 
-Đổi ngày giữa hai nhánh khi cần trúng ngày kỷ niệm (ví dụ 18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề đang dùng: xem `references/lich-va-chu-de.md`.
+| Nhánh | Nội dung | Hashtag |
+| --- | --- | --- |
+| Sầm Sơn xưa | Truyền thuyết, di tích, mốc lịch sử, ảnh xưa và nay | #SamSonBeach #SầmSơnXưa |
+| Người Sầm Sơn | Người thật đáng tôn vinh: liệt sĩ, thầy cô, ngư dân, người cứu hộ, nghệ nhân | #SamSonBeach #NgườiSầmSơn |
+
+Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không để hai bài cùng một kiểu chuyện liền nhau. Bài nhẹ, dễ chia sẻ để sáng; bài cảm xúc mạnh để tối. Ưu tiên trúng ngày kỷ niệm (18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề: `references/lich-va-chu-de.md`.
 
 ## Quy trình một bài
 
@@ -24,6 +26,7 @@ Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyế
 4. **Viết caption** theo khung bên dưới, kèm 3-4 phương án hook.
 5. **Đưa vào Drive**: tạo thư mục bài trong "Bài chưa Đăng", tải ảnh lên, tạo Google Doc theo `assets/mau-doc.html`.
 6. **Báo anh Nam** link thư mục, nói hook đề xuất và điểm nào cần anh quyết (ảnh, xin phép gia đình...).
+7. **Anh duyệt xong thì lên lịch** trên Meta Business Suite (Chrome Browser 2, trang Sầm Sơn Beach) theo khung giờ của ngày, dùng đúng caption trong Doc bản anh đã sửa (Facebook không có chữ đậm: gõ hook như chữ thường). Cách tải ảnh vào trình soạn bài: `references/len-lich.md`. Đăng xong chuyển thư mục bài sang "Bài đã đăng".
 
 ## Khung caption (mẫu đã duyệt)
 
