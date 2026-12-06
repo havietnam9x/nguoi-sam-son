@@ -10,7 +10,7 @@
 ## Quyền dùng ảnh
 
 - Ảnh từ cổng phường hay báo: ghi "Nguồn và ảnh: tên nguồn (ngày)".
-- Ảnh Wikimedia Commons: đọc giấy phép. CC BY / CC BY-SA bắt buộc ghi tên tác giả và giấy phép trong caption ("Ảnh: Bùi Thụy Đào Nguyên (CC BY-SA 4.0)"). Ảnh hơn 100 năm (bưu ảnh thời Pháp) là phạm vi công cộng, vẫn ghi nguồn.
+- Ảnh Wikimedia Commons: đọc giấy phép. CC BY / CC BY-SA bắt buộc ghi tên tác giả và giấy phép, gõ vào phần mô tả của ảnh khi lên lịch, không ghi trong caption ("Ảnh: Bùi Thụy Đào Nguyên (CC BY-SA 4.0)"). Ảnh hơn 100 năm (bưu ảnh thời Pháp) là phạm vi công cộng, vẫn ghi nguồn.
 - Không lấy ảnh từ trang cá nhân hay fanpage khác khi chưa xin phép.
 
 ## Cách tải về (môi trường đám mây)
