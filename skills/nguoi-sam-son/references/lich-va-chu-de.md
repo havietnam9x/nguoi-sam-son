@@ -1,24 +1,25 @@
 # Lịch và danh sách chủ đề
 
-Bắt đầu 8/12/2026. Số NN theo thứ tự ngày đăng. Cập nhật bảng này khi lịch đổi.
+Từ 6/12/2026: 3 bài/ngày (9h00, 15h00, 19h30). Số NN theo thứ tự đăng. Cập nhật bảng này mỗi ngày.
 
-| NN | Ngày | Nhánh | Chủ đề | Tình trạng (6/12/2026) |
+| NN | Ngày, giờ | Nhánh | Chủ đề | Tình trạng |
 | --- | --- | --- | --- | --- |
-| 01 | T3 8/12 | Xưa | Thần Độc Cước, người giữ biển một chân | Đã soạn, anh duyệt |
-| 02 | T6 11/12 | Người | Liệt sĩ Cao Đăng Chính về với đất mẹ sau 57 năm | Đã soạn, anh duyệt |
-| 03 | T3 15/12 | Người | Thầy Lê Quốc Tĩnh, gần 35 năm dạy Hóa | Đã soạn, anh duyệt |
-| 04 | T6 18/12 | Xưa | 18/12/1981 Sầm Sơn thành thị xã, tròn 45 năm | Đủ nguồn |
-| 05 | T3 22/12 | Người | Ngày Quân đội: liệt sĩ Trần Trí Tuất hoặc cựu chiến binh Sầm Sơn | Đọc bài cổng phường |
-| 06 | T6 25/12 | Xưa | Hòn Trống Mái, "tảng đá treo" của người Pháp | Sự tích cần đối chiếu |
-| 07 | T3 29/12 | Xưa | 31/12/2019 di tích quốc gia đặc biệt | Đủ nguồn |
-| 08 | T6 1/1 | Người | Người làm việc sáng đầu năm: cứu hộ, ngư dân | Cần ảnh và phỏng vấn |
-| 09 | T3 5/1 | Xưa | 25/9/1954 bến Sầm Sơn đón đồng bào tập kết | Đủ nguồn |
-| 10 | T6 8/1 | Người | Nhân chứng ngày tập kết | Cần phỏng vấn |
-| 11 | T3 12/1 | Xưa | Làng Trường Lệ 1907, khách sạn đầu tiên ven biển | Cần rõ nguồn ảnh |
-| 12 | T6 15/1 | Người | Ngư dân Lạch Hới mùa gió bấc | Cần ảnh và phỏng vấn |
-| 13 | T3 19/1 | Xưa | Đền Cô Tiên | Cần nguồn |
-| 14 | T6 22/1 | Người | Người được người theo dõi đề cử | Chờ bình luận |
-| 15 | T3 26/1 | Xưa | Đền Tô Hiến Thành | Cần nguồn |
-| 16 | T6 29/1 | Người | Người Sầm Sơn xa quê về Tết | Theo dõi cổng phường |
+| 01 | CN 6/12 9h00 | Xưa | Thần Độc Cước, người giữ biển một chân | Đã lên lịch |
+| 02 | CN 6/12 15h00 | Người | Liệt sĩ Cao Đăng Chính về với đất mẹ sau 57 năm | Đã lên lịch |
+| 03 | CN 6/12 19h30 | Người | Thầy Lê Quốc Tĩnh, gần 35 năm dạy Hóa | Đã lên lịch |
+| 04 | T2 7/12 9h00 | Xưa | Bác Hồ kéo lưới cùng ngư dân, hè 1960 | Chờ duyệt |
+| 05 | T2 7/12 15h00 | Xưa | Hòn Trống Mái, "tảng đá treo" | Chờ duyệt |
+| 06 | T2 7/12 19h30 | Người | Người kéo lưới, hơn một thế kỷ bám biển | Chờ duyệt |
 
-Để dành: lễ hội cầu phúc đền Độc Cước (16/2 âm lịch), Bác Hồ về Sầm Sơn 17-19/7/1960 (đăng 17/7), lễ hội cầu ngư - bơi chải (mùa hè).
+## Kho chủ đề còn lại
+
+- 18/12: Sầm Sơn thành thị xã 18/12/1981, tròn 45 năm (đủ nguồn).
+- 22/12: Ngày Quân đội, cựu chiến binh / liệt sĩ Sầm Sơn (đọc bài cổng phường).
+- 31/12: di tích quốc gia đặc biệt 2019 (đủ nguồn).
+- Tập kết 25/9/1954 ở bến Sầm Sơn (đủ nguồn, thiếu ảnh tự do).
+- Làng Trường Lệ 1907, khách sạn đầu tiên (cần nguồn ảnh).
+- Chợ Sầm Sơn xưa (bưu ảnh Commons "Chợ Sầm Sơn, năm 1905", có chữ "Nhan's Blog" trên ảnh: cân nhắc).
+- Đội cứu nạn biển Sầm Sơn cứu 2 du khách bị thủy triều cô lập sau đền Độc Cước (Nhân Dân 18/5/2026; ảnh báo có bản quyền, cần ảnh khác).
+- Ngư dân Lạch Hới, người cứu hộ, người được đề cử (cần ảnh và phỏng vấn).
+- Đền Cô Tiên, đền Tô Hiến Thành, sự tích Trống Mái (cần nguồn).
+- Để dành: lễ hội cầu phúc đền Độc Cước (16/2 âm lịch), Bác Hồ về Sầm Sơn (17/7), lễ hội cầu ngư.
