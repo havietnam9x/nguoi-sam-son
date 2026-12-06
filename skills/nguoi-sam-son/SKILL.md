@@ -45,13 +45,10 @@ nối thẳng từ chuyện vừa kể.]
 
 [Câu hỏi mời người đọc kể chuyện của họ: khối riêng]
 
-Nguồn: tên nguồn (ngày đăng)
-Ảnh: tác giả (giấy phép) nếu ảnh không phải của nguồn trên
-
 #SamSonBeach #NgườiSầmSơn
 ```
 
-Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng nguồn và dòng hashtag tách riêng để không lẫn vào chuyện. Khi tạo Doc bằng HTML, chèn `<p><br></p>` giữa các khối, nếu không Drive gộp mọi khối thành một đoạn liền; tải lại Doc dạng markdown để soát có dòng trống.
+Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng hashtag tách riêng để không lẫn vào chuyện. **Caption không có dòng Nguồn/Ảnh** (anh Nam 6/12/2026). Việc kiểm chứng nguồn vẫn làm đủ, ghi trong Doc (mục "Dữ kiện và nguồn" và "Ghi công (không đưa vào caption)"). Ảnh bắt buộc ghi công (Commons CC BY-SA, ảnh cổng phường) thì khi lên lịch gõ ghi công vào phần mô tả của từng ảnh trên Facebook, không gõ vào caption. Khi tạo Doc bằng HTML, chèn `<p><br></p>` giữa các khối, nếu không Drive gộp mọi khối thành một đoạn liền; tải lại Doc dạng markdown để soát có dòng trống.
 
 Giọng văn: kể như người địa phương kể cho nhau nghe, câu ngắn, chi tiết thật (ngày tháng, con số, tên đất). **Bài nào cũng kết bằng một khối tự hào về con người và Sầm Sơn** (anh Nam dặn 6/12/2026), đặt ngay trước câu hỏi. Câu kết phải mọc ra từ chính chuyện vừa kể (người thợ đá và họa sĩ của nhà thờ, ngư dân giữ nghề, bà con hiến máu), không dùng câu chung chung gắn vào bài nào cũng được, không lên lớp. Câu kết là lời của fanpage nên được bày tỏ cảm xúc, nhưng không được thêm dữ kiện mà nguồn không có. Không dùng dấu gạch dài (—), dùng dấu "-". Không emoji.
 
