@@ -32,10 +32,10 @@ Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không �
 
 ## Khung caption (mẫu đã duyệt)
 
-Caption ngắn, 60-120 chữ, ảnh là chính. Chia **khối**, không chia từng câu một đoạn:
+Caption ngắn, 60-120 chữ, ảnh là chính. Chia **khối**, không chia từng câu một đoạn. **Giữa các khối luôn có một dòng trống** (hook / thân bài / kết tự hào / câu hỏi / nguồn / hashtag), đúng như anh Nam sửa 3 bài 6/12 cho người đọc dễ đọc. Mỗi dòng thân bài ngắn, khoảng 10-15 chữ, một ý:
 
 ```
-**[Hook: một dòng, in đậm]**
+**[Hook: một dòng, in đậm, tối đa khoảng 12 chữ]**
 
 [Khối thân bài: 3-6 câu, mỗi câu xuống dòng liền nhau, KHÔNG có dòng trống giữa các câu.
 Chuyện dài có thể tách 2 khối, ví dụ khối 1 là câu chuyện, khối 2 là nơi chốn hay ý nghĩa.]
@@ -51,7 +51,7 @@ Nguồn: tên nguồn (ngày đăng)
 #SamSonBeach #NgườiSầmSơn
 ```
 
-Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng nguồn và dòng hashtag tách riêng để không lẫn vào chuyện.
+Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng nguồn và dòng hashtag tách riêng để không lẫn vào chuyện. Khi tạo Doc bằng HTML, chèn `<p><br></p>` giữa các khối, nếu không Drive gộp mọi khối thành một đoạn liền; tải lại Doc dạng markdown để soát có dòng trống.
 
 Giọng văn: kể như người địa phương kể cho nhau nghe, câu ngắn, chi tiết thật (ngày tháng, con số, tên đất). **Bài nào cũng kết bằng một khối tự hào về con người và Sầm Sơn** (anh Nam dặn 6/12/2026), đặt ngay trước câu hỏi. Câu kết phải mọc ra từ chính chuyện vừa kể (người thợ đá và họa sĩ của nhà thờ, ngư dân giữ nghề, bà con hiến máu), không dùng câu chung chung gắn vào bài nào cũng được, không lên lớp. Câu kết là lời của fanpage nên được bày tỏ cảm xúc, nhưng không được thêm dữ kiện mà nguồn không có. Không dùng dấu gạch dài (—), dùng dấu "-". Không emoji.
 
