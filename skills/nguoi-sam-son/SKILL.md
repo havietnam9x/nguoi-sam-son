@@ -24,11 +24,12 @@ Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không �
 
 1. **Chọn chuyện.** Quét tin mới trước (`references/nguon.md`: Tab Tin tức của Google 14-30 ngày, cổng phường Sầm Sơn và Nam Sầm Sơn), rồi mới đến lịch và kho chủ đề. Ưu tiên chuyện mới, có ảnh dùng được và một chi tiết làm người ta dừng lại.
 2. **Đọc tận nơi nguồn gốc.** Mở bài gốc, không dựa vào đoạn trích của kết quả tìm kiếm. Ghi lại từng dữ kiện sẽ dùng kèm nguồn và ngày đăng. Lấy nguồn đa dạng: cổng phường là nguồn chính nhưng mỗi bài nên đối chiếu thêm ít nhất một nguồn khác khi có (VnExpress, Báo Văn Hóa, Nhân Dân, Báo Thanh Hóa...).
-3. **Lấy ảnh** (cách làm ở `references/anh.md`). 2-3 ảnh, ảnh bìa là ảnh kể chuyện mạnh nhất. Đặt tên `01-mo-ta-ngan.jpg`, `02-...`.
+3. **Lấy ảnh** (cách làm ở `references/anh.md`). **Tối thiểu 3 ảnh mỗi bài** (anh Nam 8/12/2026), ảnh bìa là ảnh kể chuyện mạnh nhất. Nguồn chính không đủ 3 ảnh thì tìm thêm ảnh cùng sự kiện trên internet (cổng phường còn lại, báo, Commons); tìm hết mà vẫn không có thì 1-2 ảnh vẫn được, ghi rõ trong Doc. Bỏ ảnh chụp màn hình truyền hình có logo (TTV, Báo Thanh Hóa). Ảnh phải là **file ảnh thật trong thư mục bài**, không chỉ chèn trong Doc. Đặt tên `NN-anh-01.jpg`, `NN-anh-02.jpg`... theo đúng thứ tự đăng.
 4. **Viết caption** theo khung bên dưới, kèm 3-4 phương án hook.
 5. **Đưa vào Drive**: tạo thư mục bài trong "Bài chưa Đăng", tải ảnh lên, tạo Google Doc theo `assets/mau-doc.html`.
-6. **Báo anh Nam** link thư mục, nói hook đề xuất và điểm nào cần anh quyết (ảnh, xin phép gia đình...).
-7. **Anh duyệt xong thì lên lịch** trên Meta Business Suite (Chrome Browser 2, trang Sầm Sơn Beach) theo khung giờ của ngày, dùng đúng caption trong Doc bản anh đã sửa (Facebook không có chữ đậm: gõ hook như chữ thường). Cách tải ảnh vào trình soạn bài: `references/len-lich.md`. Đăng xong chuyển thư mục bài sang "Bài đã đăng".
+6. **Rà trước khi gửi duyệt**: đếm file ảnh trong từng thư mục bài (đủ 3, hoặc đã ghi lý do), caption đúng khung, không gạch dài, không dòng Nguồn/Ảnh.
+7. **Gửi anh Nam duyệt**: viết đủ bài cho cả tuần, gửi link thư mục "Bài chưa Đăng" vào nhóm Zalo "HVN Giao việc" qua ứng dụng MIO Hub trên máy anh **vào thứ Tư hằng tuần**; báo cáo tình trạng đăng bài cũng gửi vào nhóm đó (cách làm ở `references/len-lich.md`). Nêu hook đề xuất và điểm cần anh quyết (ảnh, xin phép gia đình...).
+8. **Anh duyệt xong thì lên lịch** trên Meta Business Suite (Chrome có quyền quản trị Trang Sầm Sơn Beach; tên Browser đổi theo phiên, chọn theo deviceId đã lưu trong bộ nhớ dự án) ít nhất 20 phút trước giờ đăng theo khung giờ của ngày, dùng đúng caption trong Doc bản anh đã sửa (Facebook không có chữ đậm: gõ hook như chữ thường). Cách tải ảnh vào trình soạn bài: `references/len-lich.md`. Đăng xong chuyển thư mục bài sang "Bài đã đăng".
 
 ## Khung caption (mẫu đã duyệt)
 
