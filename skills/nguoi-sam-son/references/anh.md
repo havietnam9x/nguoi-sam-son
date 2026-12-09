@@ -5,7 +5,7 @@
 - Tối thiểu 3 ảnh mỗi bài (anh Nam 8/12/2026). Thiếu thì tìm thêm ảnh cùng sự kiện trên internet; không có thì 1-2 ảnh vẫn được, ghi lý do trong Doc. Không dùng ảnh chụp màn hình truyền hình có logo (TTV, baothanhhoa.vn). Ảnh bìa là ảnh kể chuyện mạnh nhất và khớp với hook.
 - Bài lịch sử: đặt ảnh xưa cạnh ảnh nay cùng một góc thì rất mạnh (ví dụ bưu ảnh đền Độc Cước 1905 và bậc đá hôm nay).
 - Không dùng ảnh chụp riêng một trẻ em làm tâm điểm.
-- Ảnh do Trang tự chụp luôn tốt hơn; ghi vào Doc gợi ý chụp lại nếu có thể (góc, giờ).
+- Ảnh do đội Sầm Sơn Beach tự chụp luôn tốt hơn; ghi vào Doc gợi ý chụp lại nếu có thể (góc, giờ).
 
 ## Quyền dùng ảnh
 

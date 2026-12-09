@@ -1,6 +1,6 @@
 # Lên lịch bài trên Meta Business Suite
 
-Trình soạn: https://business.facebook.com/latest/composer?asset_id=1576788269250646&business_id=644066989387992 (Trang Sầm Sơn Beach, Chrome Browser 2).
+Trình soạn: https://business.facebook.com/latest/composer?asset_id=1576788269250646&business_id=644066989387992 (fanpage Sầm Sơn Beach; Chrome có quyền quản trị, chọn theo deviceId trong bộ nhớ dự án).
 
 ## Tải ảnh vào trình soạn (không có công cụ tải file)
 

@@ -5,7 +5,7 @@ description: Viết và soạn sẵn bài cho series "Chuyện con người, l�
 
 # Người Sầm Sơn: series chuyện con người và lịch sử
 
-Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyến từng chạy tốt nhất của Trang sau lễ hội: bài người "canh sóng" 1.190 tương tác, "100 năm lột xác" 1.033. Tinh thần: **tôn vinh người Sầm Sơn, niềm tự hào quê biển, lan tỏa điều tích cực**. Người đọc là người Sầm Sơn, người Thanh Hóa xa quê và du khách từng đến. Họ lướt nhanh, dừng lại vì một bức ảnh, ở lại vì một câu.
+Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyến từng chạy tốt nhất của fanpage sau lễ hội: bài người "canh sóng" 1.190 tương tác, "100 năm lột xác" 1.033. Tinh thần: **tôn vinh người Sầm Sơn, niềm tự hào quê biển, lan tỏa điều tích cực**. Người đọc là người Sầm Sơn, người Thanh Hóa xa quê và du khách từng đến. Họ lướt nhanh, dừng lại vì một bức ảnh, ở lại vì một câu.
 
 ## Hai nhánh, ba bài mỗi ngày
 
@@ -29,7 +29,7 @@ Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không �
 5. **Đưa vào Drive**: tạo thư mục bài trong "Bài chưa Đăng", tải ảnh lên, tạo Google Doc theo `assets/mau-doc.html`.
 6. **Rà trước khi gửi duyệt**: đếm file ảnh trong từng thư mục bài (đủ 3, hoặc đã ghi lý do), caption đúng khung, không gạch dài, không dòng Nguồn/Ảnh.
 7. **Gửi anh Nam duyệt**: viết đủ bài cho cả tuần, gửi link thư mục "Bài chưa Đăng" vào nhóm Zalo "HVN Giao việc" qua ứng dụng MIO Hub trên máy anh **vào thứ Tư hằng tuần**; báo cáo tình trạng đăng bài cũng gửi vào nhóm đó (cách làm ở `references/len-lich.md`). Nêu hook đề xuất và điểm cần anh quyết (ảnh, xin phép gia đình...).
-8. **Anh duyệt xong thì lên lịch** trên Meta Business Suite (Chrome có quyền quản trị Trang Sầm Sơn Beach; tên Browser đổi theo phiên, chọn theo deviceId đã lưu trong bộ nhớ dự án) ít nhất 20 phút trước giờ đăng theo khung giờ của ngày, dùng đúng caption trong Doc bản anh đã sửa (Facebook không có chữ đậm: gõ hook như chữ thường). Cách tải ảnh vào trình soạn bài: `references/len-lich.md`. Đăng xong chuyển thư mục bài sang "Bài đã đăng".
+8. **Anh duyệt xong thì lên lịch** trên Meta Business Suite (Chrome có quyền quản trị fanpage Sầm Sơn Beach; tên Browser đổi theo phiên, chọn theo deviceId đã lưu trong bộ nhớ dự án) ít nhất 20 phút trước giờ đăng theo khung giờ của ngày, dùng đúng caption trong Doc bản anh đã sửa (Facebook không có chữ đậm: gõ hook như chữ thường). Cách tải ảnh vào trình soạn bài: `references/len-lich.md`. Đăng xong chuyển thư mục bài sang "Bài đã đăng".
 
 ## Khung caption (mẫu đã duyệt)
 
@@ -52,6 +52,8 @@ nối thẳng từ chuyện vừa kể.]
 Vì sao như vậy: anh Nam sửa cả 3 bài mẫu theo đúng hướng gộp các câu thân bài thành một khối liền. Trên Facebook, mỗi dòng trống làm bài dài ra và đẩy ảnh lên khỏi màn hình; một khối gọn đọc như một câu chuyện liền mạch. Dòng hashtag tách riêng để không lẫn vào chuyện. **Caption không có dòng Nguồn/Ảnh** (anh Nam 6/12/2026). Việc kiểm chứng nguồn vẫn làm đủ, ghi trong Doc (mục "Dữ kiện và nguồn" và "Ghi công (không đưa vào caption)"). Ảnh bắt buộc ghi công (Commons CC BY-SA, ảnh cổng phường) thì khi lên lịch gõ ghi công vào phần mô tả của từng ảnh trên Facebook, không gõ vào caption. Khi tạo Doc bằng HTML, chèn `<p><br></p>` giữa các khối, nếu không Drive gộp mọi khối thành một đoạn liền; tải lại Doc dạng markdown để soát có dòng trống.
 
 Giọng văn: kể như người địa phương kể cho nhau nghe, câu ngắn, chi tiết thật (ngày tháng, con số, tên đất). **Bài nào cũng kết bằng một khối tự hào về con người và Sầm Sơn** (anh Nam dặn 6/12/2026), đặt ngay trước câu hỏi. Câu kết phải mọc ra từ chính chuyện vừa kể (người thợ đá và họa sĩ của nhà thờ, ngư dân giữ nghề, bà con hiến máu), không dùng câu chung chung gắn vào bài nào cũng được, không lên lớp. Câu kết là lời của fanpage nên được bày tỏ cảm xúc, nhưng không được thêm dữ kiện mà nguồn không có. Không dùng dấu gạch dài (—), dùng dấu "-". Không emoji.
+
+**Fanpage xưng bằng tên riêng "Sầm Sơn Beach"** (anh Nam 9/12/2026), không xưng "Trang", "page", "fanpage", "ad", "admin" hay "chúng tôi". Gọi tên riêng nghe thân thiện như một người bạn quê biển đang trò chuyện. Ví dụ: "Kể cho Sầm Sơn Beach nghe với.", "Hãy cùng Sầm Sơn Beach thắp một nén tâm nhang cho liệt sĩ...", "Gửi Sầm Sơn Beach tấm ảnh của bạn nhé." Áp dụng cả trong câu kết, câu hỏi và trả lời bình luận. Trước khi gửi duyệt, tìm trong caption các chữ "Trang", "page", "ad" để thay. Chữ "trang" mang nghĩa khác (nghĩa trang, trang phục, trang web) thì giữ.
 
 ## Hook
 
@@ -82,4 +84,4 @@ Hook là dòng duy nhất người lướt chắc chắn đọc, phải đứng 
 
 - Phân tích fanpage và lý do chọn tuyến: https://claude.ai/artifact/WqYwEkw8vByp98SYir5j14
 - Kế hoạch series 8 tuần đầu: https://claude.ai/artifact/HXGa92s55wAAWyXRAHRb6J
-- Văn phong cá nhân của anh Nam (skill van-phong-ha-viet-nam) KHÔNG áp dụng ở đây: đây là giọng của Trang, kể chuyện quê, không phải giọng chuyên gia SEO.
+- Văn phong cá nhân của anh Nam (skill van-phong-ha-viet-nam) KHÔNG áp dụng ở đây: đây là giọng của fanpage Sầm Sơn Beach, kể chuyện quê, không phải giọng chuyên gia SEO.

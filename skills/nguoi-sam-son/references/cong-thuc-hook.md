@@ -2,7 +2,7 @@
 
 **Hook phải ngắn: tối đa khoảng 12 chữ**, một câu hoặc hai vế ngắn (anh Nam 6/12/2026: "hook dài quá, dùng công thức để viết"). Viết theo một công thức trong bảng, ghi tên công thức và số chữ cạnh từng phương án trong Doc. Ví dụ rút gọn đã làm: "Mùa hè tắm biển. Mùa đông, kéo lưới cùng ngư dân." (9 chữ), "Một ngày hội, 315 đơn vị máu." (7 chữ).
 
-Hook tốt cho tuyến này tạo một khoảng trống cảm xúc hoặc tò mò mà phần thân bài lấp vào. Nó phải đúng sự thật trong nguồn: hook gây sốc nhưng sai là phá uy tín Trang.
+Hook tốt cho tuyến này tạo một khoảng trống cảm xúc hoặc tò mò mà phần thân bài lấp vào. Nó phải đúng sự thật trong nguồn: hook gây sốc nhưng sai là phá uy tín Sầm Sơn Beach.
 
 Không dùng: câu giật gân kiểu "Bạn sẽ không tin...", câu hỏi chung chung ("Bạn có biết...?"), câu mở sáo ("Sầm Sơn không chỉ có biển...").
 
