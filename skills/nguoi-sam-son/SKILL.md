@@ -9,7 +9,7 @@ Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyế
 
 ## Hai nhánh, nhịp đăng
 
-Số bài mỗi ngày do anh Nam chốt (6/12/2026: 3 bài lúc 9h00, 15h00, 19h30; 13/12/2026 em đề xuất 2 bài lúc 15h00 và 19h30, xem bộ nhớ dự án để biết anh chốt gì). Bài mạnh nhất luôn đăng lúc 19h30. Khung 9h00 yếu nhất (trung vị 267 người xem tuần 6-13/12). Ngày nào không đủ chuyện qua bộ lọc thì đăng ít bài hơn, không đăng bài đệm. Anh Nam duyệt bài trong Drive, rồi lên lịch trên Meta Business Suite.
+Từ 14/12/2026 (em đề xuất 13/12 theo số liệu tuần đầu, anh Nam có thể đổi): **2 bài/ngày lúc 15h00 và 21h00**, bỏ khung 9h00, chạy thử 2 tuần đến 27/12 rồi đọc lại số liệu. Lý do: tuần 6-13/12 khung 9h00 có trung vị 267 người xem, 15h00 là 459, 19h30 là 794; 2 bài mạnh nhất (nhà thờ, liệt sĩ Cao Đăng Chính) đều đăng 15h00; Meta báo người theo dõi hoạt động nhiều nhất lúc 22h00. Bài mạnh nhất (tri ân, nhiều cảm xúc) đăng 21h00, bài thứ hai 15h00. Ngày nào không đủ chuyện qua bộ lọc thì đăng 1 bài, không đăng bài đệm. Anh Nam duyệt bài trong Drive, rồi lên lịch trên Meta Business Suite.
 
 | Nhánh | Nội dung | Hashtag |
 | --- | --- | --- |
@@ -30,7 +30,28 @@ Tin mới vẫn được ưu tiên **khi qua bộ lọc** (quy tắc "ít nhất
 
 Không đăng reel vài giây và bài chỉ có chữ (49 và 84 người xem). Câu hỏi cuối bài phải trả lời được trong một dòng ("Bạn đã từng lên đền Độc Cước chưa?", "Gửi một lời tri ân tới anh nhé"), không mời người đọc kể cả một câu chuyện.
 
-Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không để hai bài cùng một kiểu chuyện liền nhau. Bài cảm xúc mạnh nhất để 19h30. Ưu tiên trúng ngày kỷ niệm (18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề: `references/lich-va-chu-de.md`.
+Mỗi ngày trộn hai nhánh khi được (ví dụ 1 bài Xưa + 1 bài Người), không để hai bài cùng một kiểu chuyện liền nhau. Bài cảm xúc mạnh nhất để 21h00. Ưu tiên trúng ngày kỷ niệm (18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề: `references/lich-va-chu-de.md`.
+
+## Tỷ lệ 80/20 (anh Nam 13/12/2026)
+
+**80% bài thuộc tuyến đã hiệu quả, 20% bài thử nội dung mới.** Ở nhịp 2 bài/ngày, mỗi tuần 14 bài: 11 bài tuyến hiệu quả, 3 bài thử (làm tròn: 2-3 bài thử).
+
+Tuyến hiệu quả (chọn từ đây cho 80%):
+
+| Tuyến | Bằng chứng tuần đầu |
+| --- | --- |
+| Tri ân liệt sĩ: đi rồi về sau nhiều năm | Cao Đăng Chính 14.628, Trần Trí Tuất 4.034 |
+| Người giữ nghề, giữ việc lâu năm (thầy cô, ngư dân, nghệ nhân) | Thầy giáo 35 năm 6.800 |
+| Nơi chốn biểu tượng, xưa và nay | Nhà thờ hơn 100 năm 25.699, Bác Hồ 1960 1.068 |
+| Người thường làm việc lớn, có con số và quãng đời | 240 triệu ông Phạm Ngọc Ưng 2.665 |
+
+Bài thử (20%) vẫn phải qua **Bộ lọc chuyện**, chỉ khác ở dạng hoặc chủ đề. Mỗi bài thử ghi rõ trong Doc: "BÀI THỬ: [điều đang thử]", và chỉ thử **một** biến mỗi bài để đọc được kết quả. Gợi ý hướng thử:
+
+- Chủ đề mới: món ăn, nghề biển gắn một người có tên (một người bán hàng ở chợ hay ở bãi biển nhiều chục năm), chuyện người trẻ Sầm Sơn đi xa rồi về.
+- Dạng mới: album ảnh xưa và nay cùng một góc (5-10 ảnh, caption rất ngắn), câu hỏi nhận diện ảnh xưa ("Bạn có nhận ra góc này?").
+- Không thử lại dạng đã chết: tin hoạt động tổ chức, reel vài giây, bài chỉ có chữ.
+
+Đo sau 7 ngày bằng **Người xem** trong Thông tin chi tiết > Nội dung. Bài thử đạt trên trung vị tuyến hiệu quả của tuần đó thì đưa dạng ấy vào tuyến hiệu quả; dưới trung vị bài tin tổ chức (120) thì bỏ; ở giữa thì thử thêm 1 lần. Ghi kết quả vào bộ nhớ dự án. Không đặt bài thử ở khung 21h00 khi tuần đó còn bài tuyến hiệu quả chưa đăng.
 
 ## Quy trình một bài
 

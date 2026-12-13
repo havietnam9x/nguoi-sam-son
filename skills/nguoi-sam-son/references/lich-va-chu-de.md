@@ -1,6 +1,6 @@
 # Lịch và danh sách chủ đề
 
-Từ 6/12/2026: 3 bài/ngày (9h00, 15h00, 19h30). Số NN theo thứ tự đăng. Cập nhật bảng này mỗi ngày.
+Từ 6/12/2026: 3 bài/ngày (9h00, 15h00, 19h30). Từ 14/12/2026: 2 bài/ngày (15h00, 21h00), 80% tuyến hiệu quả, 20% bài thử. Số NN theo thứ tự đăng. Cập nhật bảng này mỗi ngày.
 
 | NN | Ngày, giờ | Nhánh | Chủ đề | Tình trạng |
 | --- | --- | --- | --- | --- |
