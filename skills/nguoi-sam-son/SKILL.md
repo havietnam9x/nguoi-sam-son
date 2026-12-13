@@ -7,22 +7,34 @@ description: Viết và soạn sẵn bài cho series "Chuyện con người, l�
 
 Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyến từng chạy tốt nhất của fanpage sau lễ hội: bài người "canh sóng" 1.190 tương tác, "100 năm lột xác" 1.033. Tinh thần: **tôn vinh người Sầm Sơn, niềm tự hào quê biển, lan tỏa điều tích cực**. Người đọc là người Sầm Sơn, người Thanh Hóa xa quê và du khách từng đến. Họ lướt nhanh, dừng lại vì một bức ảnh, ở lại vì một câu.
 
-## Hai nhánh, ba bài mỗi ngày
+## Hai nhánh, nhịp đăng
 
-Từ 6/12/2026 series đăng **3 bài mỗi ngày**: sáng 9h00, chiều 15h00, tối 19h30. Anh Nam duyệt 3 bài của ngày trong Drive, rồi lên lịch cả 3 trên Meta Business Suite.
+Số bài mỗi ngày do anh Nam chốt (6/12/2026: 3 bài lúc 9h00, 15h00, 19h30; 13/12/2026 em đề xuất 2 bài lúc 15h00 và 19h30, xem bộ nhớ dự án để biết anh chốt gì). Bài mạnh nhất luôn đăng lúc 19h30. Khung 9h00 yếu nhất (trung vị 267 người xem tuần 6-13/12). Ngày nào không đủ chuyện qua bộ lọc thì đăng ít bài hơn, không đăng bài đệm. Anh Nam duyệt bài trong Drive, rồi lên lịch trên Meta Business Suite.
 
 | Nhánh | Nội dung | Hashtag |
 | --- | --- | --- |
 | Sầm Sơn xưa | Truyền thuyết, di tích, mốc lịch sử, ảnh xưa và nay | #SamSonBeach #SầmSơnXưa |
 | Người Sầm Sơn | Người thật đáng tôn vinh: liệt sĩ, thầy cô, ngư dân, người cứu hộ, nghệ nhân | #SamSonBeach #NgườiSầmSơn |
 
-**Ưu tiên chuyện mới, có tính thời sự** (anh Nam dặn 6/12/2026): mỗi ngày ít nhất 2/3 bài lấy từ tin trong 2-3 tuần gần nhất (sự kiện của phường, người thật vừa được nhắc tới, chuyện đúng mùa, đúng dịp). Chuyện lịch sử thuần chỉ dùng khi trúng ngày kỷ niệm hoặc nối được với một tin mới; các bài lịch sử đã viết sẵn nằm ở thư mục "Bài dự trữ" trên Drive.
+## Bộ lọc chuyện (bắt buộc, từ 13/12/2026)
 
-Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không để hai bài cùng một kiểu chuyện liền nhau. Bài nhẹ, dễ chia sẻ để sáng; bài cảm xúc mạnh để tối. Ưu tiên trúng ngày kỷ niệm (18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề: `references/lich-va-chu-de.md`.
+Số liệu tuần đầu (23 bài, 6-13/12/2026; báo cáo: https://claude.ai/artifact/LnaeTTPa7VWd5FS7tGy389) cho thấy một quy luật rõ: 4 bài kể **một người hay một nơi qua nhiều năm** chiếm 86% người xem (nhà thờ hơn 100 năm 25.699, liệt sĩ về sau 57 năm 14.628, thầy giáo 35 năm 6.800, liệt sĩ về sau 49 năm 4.034). Trong khi đó 7 bài **tin hoạt động của tổ chức** (khai giảng, ngày hội, tuyên truyền, trao quà, hiến máu, Chữ thập đỏ) có trung vị 120. Vì vậy chuyện chỉ được viết khi đủ cả 3 điều:
+
+1. **Một nhân vật hoặc một nơi chốn có tên.** Không phải "nhà trường", "hội", "phường".
+2. **Một quãng thời gian hoặc một bước ngoặt**: X năm, đi rồi về, trước và sau, xưa và nay.
+3. **Một điều được hy sinh, giữ gìn hoặc vượt qua.**
+
+Tin hoạt động của tổ chức chỉ dùng khi bên trong có một nhân vật như vậy, và khi đó kể về nhân vật, không kể về sự kiện. Bài người mà chỉ kể một việc làm trong một ngày (tặng xe đạp, nói chuyện ở trường, khởi công nhà) cũng yếu: tìm thêm quãng đời phía sau, không có thì bỏ. Chủ đề mạnh nhất đến nay: tri ân liệt sĩ, thầy cô lâu năm, người giữ nghề nhiều đời; nơi chốn biểu tượng có ảnh xưa và nay (nhà thờ, đền Độc Cước, Bác Hồ về Sầm Sơn, bến Lạch Hới đón đồng bào miền Nam tập kết 1954-1955). Trước khi chọn, tìm trong "Bài đã đăng" để không lặp chủ đề (bài 01 đã kể đền Độc Cước).
+
+Tin mới vẫn được ưu tiên **khi qua bộ lọc** (quy tắc "ít nhất 2/3 bài là tin mới" ngày 6/12 đã bỏ). Chuyện người hay nằm trên báo, còn cổng phường gần như chỉ đăng tin hoạt động: lấy dữ kiện từ báo, còn ảnh thì tìm Commons hoặc đề xuất anh Nam cho người đi chụp nhân vật.
+
+Không đăng reel vài giây và bài chỉ có chữ (49 và 84 người xem). Câu hỏi cuối bài phải trả lời được trong một dòng ("Bạn đã từng lên đền Độc Cước chưa?", "Gửi một lời tri ân tới anh nhé"), không mời người đọc kể cả một câu chuyện.
+
+Mỗi ngày trộn hai nhánh (ví dụ 1 bài Xưa + 2 bài Người), không để hai bài cùng một kiểu chuyện liền nhau. Bài cảm xúc mạnh nhất để 19h30. Ưu tiên trúng ngày kỷ niệm (18/12 thành lập thị xã 1981, 22/12, 31/12 di tích quốc gia đặc biệt 2019, 17/7 Bác Hồ về Sầm Sơn 1960). Lịch và danh sách chủ đề: `references/lich-va-chu-de.md`.
 
 ## Quy trình một bài
 
-1. **Chọn chuyện.** Quét tin mới trước (`references/nguon.md`: Tab Tin tức của Google 14-30 ngày, cổng phường Sầm Sơn và Nam Sầm Sơn), rồi mới đến lịch và kho chủ đề. Ưu tiên chuyện mới, có ảnh dùng được và một chi tiết làm người ta dừng lại.
+1. **Chọn chuyện.** Quét tin mới (`references/nguon.md`: Tab Tin tức của Google 14-30 ngày, báo, cổng phường Sầm Sơn và Nam Sầm Sơn), lịch kỷ niệm và kho chủ đề. Mỗi ứng viên phải qua **Bộ lọc chuyện** ở trên; ghi vào Doc chuyện đạt 3 điều nào. Trong Doc cũng ghi đề xuất khung giờ.
 2. **Đọc tận nơi nguồn gốc.** Mở bài gốc, không dựa vào đoạn trích của kết quả tìm kiếm. Ghi lại từng dữ kiện sẽ dùng kèm nguồn và ngày đăng. Lấy nguồn đa dạng: cổng phường là nguồn chính nhưng mỗi bài nên đối chiếu thêm ít nhất một nguồn khác khi có (VnExpress, Báo Văn Hóa, Nhân Dân, Báo Thanh Hóa...).
 3. **Lấy ảnh** (cách làm ở `references/anh.md`). **Tối thiểu 3 ảnh mỗi bài** (anh Nam 8/12/2026), ảnh bìa là ảnh kể chuyện mạnh nhất. Nguồn chính không đủ 3 ảnh thì tìm thêm ảnh cùng sự kiện trên internet (cổng phường còn lại, báo, Commons); tìm hết mà vẫn không có thì 1-2 ảnh vẫn được, ghi rõ trong Doc. Bỏ ảnh chụp màn hình truyền hình có logo (TTV, Báo Thanh Hóa). Ảnh phải là **file ảnh thật trong thư mục bài**, không chỉ chèn trong Doc. Đặt tên `NN-anh-01.jpg`, `NN-anh-02.jpg`... theo đúng thứ tự đăng.
 4. **Viết caption** theo khung bên dưới, kèm 3-4 phương án hook.
