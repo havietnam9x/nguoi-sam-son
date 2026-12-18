@@ -1,6 +1,6 @@
 # Lịch và danh sách chủ đề
 
-Từ 6/12/2026: 3 bài/ngày (9h00, 15h00, 19h30). Từ 14/12/2026: 2 bài/ngày (15h00, 21h00), 80% tuyến hiệu quả, 20% bài thử. Số NN theo thứ tự đăng. Cập nhật bảng này mỗi ngày.
+Từ 6/12/2026: 3 bài/ngày (9h00, 15h00, 19h30). Từ 14/12/2026: 2 bài/ngày (15h00, 21h00), 80% tuyến hiệu quả, 20% bài thử. Từ 18/12/2026: 6 bài/ngày (sáng 2, chiều 2, tối 2), thêm tuyến ảnh Sầm Sơn hôm nay / xưa. Số NN theo thứ tự đăng. Cập nhật bảng này mỗi ngày.
 
 | NN | Ngày, giờ | Nhánh | Chủ đề | Tình trạng |
 | --- | --- | --- | --- | --- |
@@ -34,3 +34,13 @@ Tin mới chưa dùng (6/12/2026): Nam Sầm Sơn giải A liên hoan nghệ thu
 - Ngư dân Lạch Hới, người cứu hộ, người được đề cử (cần ảnh và phỏng vấn).
 - Đền Cô Tiên, đền Tô Hiến Thành, sự tích Trống Mái (cần nguồn).
 - Để dành: lễ hội cầu phúc đền Độc Cước (16/2 âm lịch), Bác Hồ về Sầm Sơn (17/7), lễ hội cầu ngư.
+
+## 18/12/2026 (6 bài, em tự lên lịch)
+| 27 | T6 18/12 11h45 | Hôm nay | Bốn khoảnh khắc biển Sầm Sơn (album Commons, BÀI THỬ) | Đã lên lịch |
+| 28 | T6 18/12 12h15 | Xưa | Sầm Sơn hơn trăm năm trước qua ba tấm bưu ảnh | Đã lên lịch |
+| 29 | T6 18/12 15h00 | Người | Hai ngày, 947 đơn vị máu (cổng phường 14/12) | Đã lên lịch |
+| 30 | T6 18/12 17h00 | Xưa | Đền thờ Thái úy Tô Hiến Thành (2 ảnh Commons) | Đã lên lịch |
+| 31 | T6 18/12 19h30 | Người | Gần 1.100 học sinh nghe chuyện cha anh (cổng phường 14/12) | Đã lên lịch |
+| 32 | T6 18/12 21h00 | Xưa | Tròn 45 năm Sầm Sơn thành thị xã (18/12/1981) | Đã lên lịch |
+
+Ảnh Commons đã dùng (tránh lặp): Bãi biển SS năm 1905, Sầm sơn năm 1905, Bãi biển SS ở Thanh Hóa, Bến thuyền SS, Bãi biển SS chụp từ hòn Cổ Giải, Thành phố SS (dọc), Biển SS 20160903, Bãi biển SS.JPG, Chợ SS năm 1905, Pagode du Rocher, Biển SS vào năm 1905, Đền thờ Tô Hiến Thành, Cổng đền Tô Hiến Thành. Không dùng "Biển Sầm Sơn năm 1905..jpg" (chữ blog trên ảnh).

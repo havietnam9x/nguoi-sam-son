@@ -9,7 +9,9 @@ Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyế
 
 ## Hai nhánh, nhịp đăng
 
-Từ 14/12/2026 (em đề xuất 13/12 theo số liệu tuần đầu, anh Nam có thể đổi): **2 bài/ngày lúc 15h00 và 21h00**, bỏ khung 9h00, chạy thử 2 tuần đến 27/12 rồi đọc lại số liệu. Lý do: tuần 6-13/12 khung 9h00 có trung vị 267 người xem, 15h00 là 459, 19h30 là 794; 2 bài mạnh nhất (nhà thờ, liệt sĩ Cao Đăng Chính) đều đăng 15h00; Meta báo người theo dõi hoạt động nhiều nhất lúc 22h00. Bài mạnh nhất (tri ân, nhiều cảm xúc) đăng 21h00, bài thứ hai 15h00. Ngày nào không đủ chuyện qua bộ lọc thì đăng 1 bài, không đăng bài đệm. Anh Nam duyệt bài trong Drive, rồi lên lịch trên Meta Business Suite.
+Từ 18/12/2026 (anh Nam): **6 bài/ngày, sáng 2, chiều 2, tối 2**. Giờ mặc định: 11h45 và 12h15 (hoặc 9h00 và 11h00 khi soạn từ hôm trước), 15h00 và 17h00, 19h30 và 21h00. Bài mạnh nhất (tri ân, mốc lịch sử đúng ngày) đăng 21h00, bài mạnh thứ hai 19h30. Nguồn chuyện qua bộ lọc chỉ đủ 2-3 bài/ngày, nên anh Nam chọn (18/12) lấp phần còn lại bằng **tuyến ảnh "Sầm Sơn hôm nay / Sầm Sơn xưa"**: album 3-4 ảnh thật (biển, phố, chợ, thuyền, đền, bưu ảnh xưa) kèm 2-4 dòng mô tả đúng từng ảnh, hashtag #SamSonBeach #SầmSơnHômNay hoặc #SầmSơnXưa. Không dùng tin hội nghị, tập huấn để lấp khung (tuần đầu trung vị khoảng 120 người xem). Anh Nam giao (18/12): **em tự tìm ảnh, tự soạn, tự lên lịch**, không chờ duyệt từng bài; báo lại danh sách đã lên lịch. Theo dõi trung vị theo khung giờ để xem 6 bài/ngày có làm loãng lượt xem mỗi bài không.
+
+Nhịp cũ để đối chiếu: 6-13/12 3 bài/ngày (9h00, 15h00, 19h30); 14-17/12 2 bài/ngày (15h00, 21h00). Tuần 6-13/12 trung vị người xem: 9h00 là 267, 15h00 là 459, 19h30 là 794; Meta báo người theo dõi hoạt động nhiều nhất lúc 22h00.
 
 | Nhánh | Nội dung | Hashtag |
 | --- | --- | --- |
@@ -34,7 +36,7 @@ Mỗi ngày trộn hai nhánh khi được (ví dụ 1 bài Xưa + 1 bài Ngư�
 
 ## Tỷ lệ 80/20 (anh Nam 13/12/2026)
 
-**80% bài thuộc tuyến đã hiệu quả, 20% bài thử nội dung mới.** Ở nhịp 2 bài/ngày, mỗi tuần 14 bài: 11 bài tuyến hiệu quả, 3 bài thử (làm tròn: 2-3 bài thử).
+**80% bài thuộc tuyến đã hiệu quả, 20% bài thử nội dung mới.** Ở nhịp 6 bài/ngày (42 bài/tuần): khoảng 34 bài tuyến hiệu quả (gồm tuyến ảnh nơi chốn xưa và nay), 8 bài thử, mỗi bài thử ghi "BÀI THỬ" trong Doc.
 
 Tuyến hiệu quả (chọn từ đây cho 80%):
 
