@@ -11,6 +11,16 @@ Series của fanpage Sầm Sơn Beach (11K người theo dõi). Đây là tuyế
 
 Từ 18/12/2026 (anh Nam): **6 bài/ngày, sáng 2, chiều 2, tối 2**. Giờ mặc định: 11h45 và 12h15 (hoặc 9h00 và 11h00 khi soạn từ hôm trước), 15h00 và 17h00, 19h30 và 21h00. Bài mạnh nhất (tri ân, mốc lịch sử đúng ngày) đăng 21h00, bài mạnh thứ hai 19h30. Nguồn chuyện qua bộ lọc chỉ đủ 2-3 bài/ngày, nên anh Nam chọn (18/12) lấp phần còn lại bằng **tuyến ảnh "Sầm Sơn hôm nay / Sầm Sơn xưa"**: album 3-4 ảnh thật (biển, phố, chợ, thuyền, đền, bưu ảnh xưa) kèm 2-4 dòng mô tả đúng từng ảnh, hashtag #SamSonBeach #SầmSơnHômNay hoặc #SầmSơnXưa. Không dùng tin hội nghị, tập huấn để lấp khung (tuần đầu trung vị khoảng 120 người xem). Anh Nam giao (18/12): **em tự tìm ảnh, tự soạn, tự lên lịch**, không chờ duyệt từng bài; báo lại danh sách đã lên lịch. Theo dõi trung vị theo khung giờ để xem 6 bài/ngày có làm loãng lượt xem mỗi bài không.
 
+### Lịch đăng cuốn chiếu 3 ngày (anh Nam 21/12/2026)
+
+**Luôn có sẵn lịch đăng cho 3 ngày tới. Khi bài cuối cùng trong lịch đã đăng, tự sản xuất và lên lịch 3 ngày tiếp theo**, không chờ anh nhắc, không chờ duyệt từng bài.
+
+- Một tác vụ định kỳ chạy 19h41 giờ VN mỗi ngày (trig_017qrxZsAvwTxpxmmMTHUWML). Nó mở Business Suite > Đã lên lịch: còn bài sau "bây giờ + 24 giờ" thì im lặng kết thúc; hết bài thì làm 3 ngày tiếp theo, ngay sau bài cuối.
+- Mỗi ngày tối thiểu 1 bài 19h30 (khung mạnh nhất). Thêm khung khác chỉ khi có chất liệu qua Bộ lọc chuyện hoặc ảnh thật cho tuyến Sầm Sơn hôm nay. Thực tế 21/12: nguồn chỉ đủ khoảng 1-2 bài/ngày, nên không cố đủ 6 bài bằng tin hội nghị.
+- Mỗi lượt: lên lịch, tạo thư mục Doc + ảnh trong "Bài chưa Đăng", ghi công ảnh các bài đã đăng, chuyển thư mục đã đăng sang "Bài đã đăng", cập nhật bộ nhớ dự án, rồi báo anh dưới 80 chữ: danh sách bài và điều cần anh (thường là ảnh vào thư mục "Ảnh Sầm Sơn hôm nay").
+- Bài trúng ngày lễ trong 3 ngày đó (22/12, Giáng sinh, Tết dương lịch, 31/12) ưu tiên trước.
+- Bài học 21/12: để lịch trống một ngày là mất cả ngày đăng. Lịch trống là lỗi phải tránh, không phải chuyện chờ anh nhắc.
+
 Nhịp cũ để đối chiếu: 6-13/12 3 bài/ngày (9h00, 15h00, 19h30); 14-17/12 2 bài/ngày (15h00, 21h00). Tuần 6-13/12 trung vị người xem: 9h00 là 267, 15h00 là 459, 19h30 là 794; Meta báo người theo dõi hoạt động nhiều nhất lúc 22h00.
 
 | Nhánh | Nội dung | Hashtag |

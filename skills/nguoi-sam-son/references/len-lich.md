@@ -11,7 +11,11 @@ Trang Facebook chặn fetch ra ngoài (CSP) và dán ảnh bằng Ctrl+V không 
    Cách cũ: mở ảnh gốc thành cửa sổ con bằng `window.open(url)` bên trong một trình xử lý click, rồi bấm thật một lần (popup cần thao tác người dùng). Sau đó điều hướng chính tab con đó sang từng URL ảnh khác, `window.opener` vẫn còn.
 3. Trong tab con: `fetch(location.href)` lấy Blob, `window.opener.postMessage({__img:1, name, blob}, '*')`.
 4. Bấm "Thêm ảnh/video", rồi: `new DataTransfer()`, thêm `new File([blob], name, {type:'image/jpeg'})` theo đúng thứ tự ảnh, gán `__fi.files = dt.files`, phát sự kiện `input` và `change`. Nếu lần đầu chưa hiện ảnh thì phát lại lần nữa.
-5. Kiểm tra ảnh bìa trong khung xem trước đúng ảnh 01; sai thứ tự thì gỡ ảnh và thêm lại.
+5. Kiểm tra ảnh bìa trong khung xem trước đúng ảnh 01. Lưu ý 21/12: trình soạn có lúc tự chọn ảnh bìa; Alt+Up, kéo thả, gỡ rồi thêm lại đều không đổi được. Khi đó chấp nhận và ghi chú trong Doc, hoặc chỉ đưa vào đúng ảnh muốn làm bìa trước, các ảnh khác thêm ở lượt sau.
+
+### Đưa ảnh vào Google Drive (21/12/2026)
+
+Mở thư mục bài trong tab drive.google.com/drive/u/1/folders/<id>, cài bộ nhận `message` và vá `HTMLInputElement.prototype.click`, tạo nút tạm `window.open('https://samson.thanhhoa.gov.vn/lien-he','_blank')` và bấm thật. Tab con (cổng phường) fetch toàn bộ ảnh các bài vào Blob một lần, rồi `window.opener.postMessage({__s2:1,files}, '*')` theo từng bài. Điều hướng tab Drive sang thư mục khác thì `window.opener` của tab con vẫn trỏ về đó: chỉ cần cài lại bộ nhận, gửi lại, bấm Mới > Tải tệp lên và gán `files`. Doc tạo bằng Drive connector (tải HTML lên, tự đổi sang Google Docs).
 
 Nguồn ảnh: Wikimedia chỉ trả ảnh thu nhỏ ở bề rộng chuẩn (1280, 1920) hoặc bản gốc; cổng phường là storage-vnportal.vnpt.vn (lấy URL từ thẻ img trong bài, so tỉ lệ khung để chọn đúng ảnh).
 
